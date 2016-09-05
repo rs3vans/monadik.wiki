@@ -51,7 +51,7 @@ Roughly the same as `flatMap`, but takes a lambda which returns a non-nullable t
 
 #### `filter`
 Filters any nullable type by apply a predicate, returning a non-null value on if the predicate passes.
-```
+```kotlin
 val noun: String? = dictionary[input]
         .filter { it.isNoun }
-````
+```
