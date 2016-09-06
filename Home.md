@@ -1,10 +1,5 @@
-# MonadiK #
-
-A [Kotlin](https://kotlinlang.org/) library which provides some common functional monads.
-
 ## Overview ##
-This library is a simple set of tools that allow a developer to apply functional
-monads to their code.
+This library is a simple set of tools that allow a developer to apply functional monads to their code.
 
 ## Motivation ##
 Functional programming (FP) is by no means a "silver bullet". That said, often times
@@ -23,13 +18,3 @@ This library is aimed at bringing a few common monadic patterns to Kotlin. The f
 * [[The "Option" monad]]
 * The `Either` monad
 * The `Try` monad
-
-#### `map`
-Roughly the same as `flatMap`, but takes a lambda which returns a non-nullable type (`T? => [(T) -> U] => U?`).
-
-#### `filter`
-Filters any nullable type by apply a predicate, returning a non-null value on if the predicate passes.
-```kotlin
-val noun: String? = dictionary[input]
-        .filter { it.isNoun }
-```
