@@ -1,6 +1,8 @@
 ## Overview ##
 This library is a simple set of tools that allow a developer to apply functional monads to their code.
 
+**This Wiki and the API it describes is subject to change.**
+
 ## Motivation ##
 Functional programming (FP) is by no means a "silver bullet". That said, often times
 when we apply functional concepts to our code, we end up with code that is easier to
